@@ -68,7 +68,7 @@ git clone https://github.com/your-username/iris-flower-prediction.git
 ### 2. Navigate to the project directory
 
 ```bash
-cd iris-flower-prediction
+cd iris-flower-project-using-ml
 ```
 
 ### 3. Install dependencies
